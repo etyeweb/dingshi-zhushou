@@ -1,8 +1,8 @@
 {
-  "version": "2.1.2",
+  "version": "2.1.3",
   "name": "定时助手",
-  "notes": "更新内容...\n增加语音播报功能\n增加生日提醒功能\n优化超多细节\n设置里有相关功能设置\n软件简单易懂,多点点就会了\n\n密码:52PJ",
-  "downloadUrl": "https://wwbmj.lanzouu.com/iOXsc4kg9ikd",
+  "notes": "更新内容...\n1. 运行脚本异步读取输出 + 可靠超时\n2. 音频检测 COM 对象主动释放\n3. 生日任务名称改为按需刷新\n4. 后台动作增加并发上限\n5. 空闲媒体/音频检测移出 UI 线程\n设置里有相关功能设置\n软件简单易懂,多点点就会了\n\n密码:52PJ",
+  "downloadUrl": "https://wwbmj.lanzouu.com/ieQom4krdu5a",
   "feedbackUrl": "https://www.52pojie.cn/thread-2141557-1-1.html",
-  "publishedAt": "2026-12-19"
+  "publishedAt": "2026-12-25"
 }
